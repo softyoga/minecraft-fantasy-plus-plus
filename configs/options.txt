@@ -1,0 +1,17 @@
+﻿version:3465
+lang:ru_ru
+fullscreen:true
+enableVsync:false
+maxFps:260
+renderDistance:10
+simulationDistance:8
+entityDistanceScaling:1.0
+graphicsMode:1
+ao:true
+biomeBlendRadius:2
+particles:1
+renderClouds:"false"
+mipmapLevels:4
+guiScale:2
+autoJump:false
+bobView:true
