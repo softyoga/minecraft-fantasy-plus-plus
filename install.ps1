@@ -152,6 +152,7 @@ Write-Host "Профиль Fabric установлен: $profId" -ForegroundColo
 $cfgSrc = Join-Path $scriptDir "configs"
 New-Item -ItemType Directory -Force -Path "$GameDir\config" | Out-Null
 if (Test-Path "$cfgSrc\iris.properties") { Copy-Item "$cfgSrc\iris.properties" "$GameDir\config\iris.properties" -Force }
+if (Test-Path "$cfgSrc\resolutionscaler.json") { Copy-Item "$cfgSrc\resolutionscaler.json" "$GameDir\config\resolutionscaler.json" -Force }
 if (Test-Path "$cfgSrc\sodium-options.json") { Copy-Item "$cfgSrc\sodium-options.json" "$GameDir\config\sodium-options.json" -Force }
 if (Test-Path "$cfgSrc\MakeUp-UltraFast-9.6c.zip.txt") { Copy-Item "$cfgSrc\MakeUp-UltraFast-9.6c.zip.txt" "$spDir\MakeUp-UltraFast-9.6c.zip.txt" -Force }
 if (Test-Path "$cfgSrc\options.txt") { Copy-Item "$cfgSrc\options.txt" "$GameDir\options.txt" -Force }
