@@ -1,25 +1,31 @@
-﻿# Minecraft Fantasy++ 1.4.1 (Fabric 1.20.1) + High-FPS Shaders
+﻿# Minecraft Fantasy++ 1.4.1 Custom (154 мода, Fabric 1.20.1) + 100+ FPS Shaders
 
-Готовая сборка и конфиги оптимизации (настроенная под **Ryzen 5 2600X + RX 580 8 ГБ + 16 ГБ ОЗУ**, подойдёт для любого среднего ПК).
+Кастомная сборка на базе **Fantasy++ 1.4.1** с прокачкой, кучей мобов/боссов, **JourneyMap** и максимальной оптимизацией под **Ryzen 5 2600X + RX 580 8 ГБ + 16 ГБ ОЗУ**.
 
-> Моды `.jar` и `.zip` шейдеров не хранятся напрямую в репозитории — установщик скачивает их с официального **Modrinth API** с проверкой **SHA-1**.
+> Сами `.jar` модов и `.zip` шейдеров не заливаются в git — `install.bat` скачивает все файлы напрямую с официального **Modrinth API** с проверкой **SHA-1**.
 
-## Что внутри сборки
-- **Руды, сплавы и броня:** `Mythic Metals`, `Alloy Forgery`, `Immersive Armors`, `Paladins`, `Wizards`, `Archers`, `Trinkets`
-- **Мечи и боёвка:** `Simply Swords`, `Marium's Soulslike Weaponry`, `Better Combat`, `Spell Engine`
-- **Боссы, данжи и подземелья:** `Marium's Soulslike Weaponry`, `Aquamirae`, `BetterNether`, `Dungeons and Taverns`, `Terralith`, `CTOV`, весь набор `YUNG's Better`
-- **Оптимизация (высокий FPS):** `Sodium`, `Lithium`, `Starlight`, `FerriteCore`, `EntityCulling`, `ImmediatelyFast`, `MemoryLeakFix`, `Indium`, `Iris`
-- **Шейдеры:** `MakeUp - Ultra Fast` (настроен по умолчанию), `Complementary Reimagined` (плюс `BSL` из самой сборки)
+## Что в сборке
+- **База (руды, броня, мечи, данжи, боссы):** `Mythic Metals`, `Alloy Forgery`, `Immersive Armors`, `Simply Swords`, `Marium's Soulslike Weaponry`, `Better Combat`, `Spell Engine` (`Paladins`, `Wizards`, `Archers`), `Bosses of Mass Destruction`, `Aquamirae`, `BetterNether`, `Dungeons and Taverns`, `Terralith`, `CTOV`, полный набор `YUNG's Better`.
+- **Добавлены мобы и мутанты:** `Mutant Monsters`, `Creeper Overhaul`, `Enderman Overhaul` *(+ базовые `Friends&Foes`, `Mobs of Mythology`, `More Mob Variants`, `Naturalist`)*.
+- **Добавлена прокачка персонажа:** `Pufferfish's Skills` + `Pufferfish's Attributes` + `Default Skill Trees`.
+- **Добавлена карта:** `JourneyMap` (`J` — карта, миникарта, точки смерти).
+- **Удалены:** `First-person Model` (тело от первого лица) и `Xaero's World Map` (заменён на `JourneyMap`).
+- **Оптимизация (100+ FPS):** `Sodium`, `Lithium`, `Starlight`, `FerriteCore`, `EntityCulling`, `ImmediatelyFast`, `MemoryLeakFix`, `Indium`, `Iris`, **`ModernFix`**, **`MoreCulling`**, **`BadOptimizations`**, **`Krypton`**, **`Noisium`**.
+- **Шейдеры:** `MakeUp - Ultra Fast` (настроен без тяжёлых теней для 100+ FPS), `Complementary Reimagined` и `BSL`.
 
 ## Установка в 1 клик (Legacy Launcher / `.minecraft`)
-1. Скачайте репозиторий (кнопка **Code → Download ZIP**) и распакуйте.
+1. Скачайте архив репозитория (**Code → Download ZIP**) и распакуйте.
 2. Запустите **`install.bat`**.
-3. Выберите папку игры (автоопределяется `D:\Minecraft\game` или `%APPDATA%\.minecraft`).
-4. В лаунчере выберите версию **`fabric-loader-0.16.14-1.20.1`**, выделите **`6144 МБ` (6 ГБ) ОЗУ** и запускайте.
+3. В лаунчере выберите **`fabric-loader-0.16.14-1.20.1`**, выделите **`6144 МБ` (6 ГБ) ОЗУ** и запускайте.
 
-## Установка через Modrinth App / Prism Launcher
-Просто импортируйте файл **`Fantasy++-1.4.1.mrpack`** из репозитория или вкладки **Releases**, затем скопируйте файлы из папки **`configs/`**.
+## Файлы репозитория
+- `install.bat` / `install.ps1` — автоматический установщик.
+- `Fantasy++-1.4.1.mrpack` — базовый манифест сборки (`9,5 МБ`).
+- `configs/` — `iris.properties`, `sodium-options.json`, `MakeUp-UltraFast-9.6c.zip.txt`, `options.txt`.
+- `changes.json` — полный список установленных `.jar` модов, шейдеров и изменений.
+- `modlist.json` — манифест базовых модов со ссылками и SHA-1.
 
-## Горячие клавиши шейдеров
-- **`K`** — быстро включить / выключить шейдеры.
-- **`O`** — выбрать другой шейдер (`MakeUp UltraFast` / `Complementary Reimagined` / `BSL`).
+## Горячие клавиши
+- **`J`** — карта JourneyMap.
+- **`K`** — прокачка навыков / выключение шейдеров *(если совпадут, переназначьте в Настройки → Управление)*.
+- **`O`** — выбор шейдера.
