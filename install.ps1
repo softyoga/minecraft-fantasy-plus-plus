@@ -1,11 +1,11 @@
-﻿param(
+param(
     [string]$GameDir = ""
 )
 
 $ErrorActionPreference = "Stop"
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
-Write-Host "=== Fantasy++ 1.4.1 Custom (155 mods, Fabric 1.20.1) + 100+ FPS Shaders ===" -ForegroundColor Cyan
+Write-Host "=== Fantasy++ 1.4.1 Custom (168 mods, Fabric 1.20.1) + 100+ FPS Shaders ===" -ForegroundColor Cyan
 
 if (-not $GameDir) {
     if (Test-Path "D:\Minecraft\game") {
@@ -107,7 +107,20 @@ $extraSlugs = @(
     "mutant-monsters",
     "default-skill-trees",
     "attributes",
-    "ggtu"
+    "ggtu",
+    "neat",
+    "jade",
+    "regions-unexplored",
+    "when-dungeons-arise",
+    "towns-and-towers",
+    "structory",
+    "tierify",
+    "necronomicon",
+    "majruszs-enchantments",
+    "majrusz-library",
+    "enchantment-descriptions",
+    "bookshelf-lib",
+    "extra-enchantments-and-curses"
 )
 foreach ($slug in $extraSlugs) {
     try {

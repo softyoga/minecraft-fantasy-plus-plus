@@ -1,4 +1,4 @@
-﻿# Minecraft Fantasy++ 1.4.1 Custom (155 модов, Fabric 1.20.1) + 100+ FPS Shaders
+# Minecraft Fantasy++ 1.4.1 Custom (168 модов, Fabric 1.20.1) + 100+ FPS Shaders
 
 Кастомная сборка на базе **Fantasy++ 1.4.1** с прокачкой, кучей мобов/боссов, **JourneyMap** и максимальной оптимизацией под **Ryzen 5 2600X + RX 580 8 ГБ + 16 ГБ ОЗУ**.
 
@@ -11,6 +11,10 @@
 - **Добавлена карта:** `JourneyMap` (`J` — карта, миникарта, точки смерти).
 - **Удалены:** `First-person Model` (тело от первого лица) и `Xaero's World Map` (заменён на `JourneyMap`).
 - **Оптимизация (100+ FPS):** `Sodium`, `Lithium`, `Starlight`, `FerriteCore`, `EntityCulling`, `ImmediatelyFast`, `MemoryLeakFix`, `Indium`, `Iris`, **`ModernFix`**, **`MoreCulling`**, **`BadOptimizations`**, **`Krypton`**, **`Noisium`**.
+- **Полоски ХП и HUD:** `Neat`, `Jade`.
+- **Доп. биомы, данжи и деревни:** `Regions Unexplored`, `When Dungeons Arise`, `Towns and Towers`, `Structory`.
+- **Уникальные статы оружия и брони:** `Tierify` *(редкость, перековка, разные характеристики на каждом мече и броне)*.
+- **Новые зачарования и описания:** `Majrusz's Enchantments`, `Extra Enchantments and Curses`, `Enchantment Descriptions`.
 - **Апскейлинг и генерация кадров:** `GGTU 5.2.7` (включены `TEMPORAL BALANCED` + `Frame Gen X2`, оверлей и низкая задержка).
 - **Шейдеры:** `MakeUp - Ultra Fast` (настроен без тяжёлых теней для 100+ FPS), `Complementary Reimagined` и `BSL`.
 
