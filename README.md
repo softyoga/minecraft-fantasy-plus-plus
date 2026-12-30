@@ -1,4 +1,4 @@
-﻿# Minecraft Fantasy++ 1.4.1 Custom (154 мода, Fabric 1.20.1) + 100+ FPS Shaders
+﻿# Minecraft Fantasy++ 1.4.1 Custom (155 модов, Fabric 1.20.1) + 100+ FPS Shaders
 
 Кастомная сборка на базе **Fantasy++ 1.4.1** с прокачкой, кучей мобов/боссов, **JourneyMap** и максимальной оптимизацией под **Ryzen 5 2600X + RX 580 8 ГБ + 16 ГБ ОЗУ**.
 
@@ -11,6 +11,7 @@
 - **Добавлена карта:** `JourneyMap` (`J` — карта, миникарта, точки смерти).
 - **Удалены:** `First-person Model` (тело от первого лица) и `Xaero's World Map` (заменён на `JourneyMap`).
 - **Оптимизация (100+ FPS):** `Sodium`, `Lithium`, `Starlight`, `FerriteCore`, `EntityCulling`, `ImmediatelyFast`, `MemoryLeakFix`, `Indium`, `Iris`, **`ModernFix`**, **`MoreCulling`**, **`BadOptimizations`**, **`Krypton`**, **`Noisium`**.
+- **Апскейлинг и генерация кадров:** `GGTU 5.2.7` (включены `TEMPORAL BALANCED` + `Frame Gen X2`, оверлей и низкая задержка).
 - **Шейдеры:** `MakeUp - Ultra Fast` (настроен без тяжёлых теней для 100+ FPS), `Complementary Reimagined` и `BSL`.
 
 ## Установка в 1 клик (Legacy Launcher / `.minecraft`)
@@ -21,7 +22,7 @@
 ## Файлы репозитория
 - `install.bat` / `install.ps1` — автоматический установщик.
 - `Fantasy++-1.4.1.mrpack` — базовый манифест сборки (`9,5 МБ`).
-- `configs/` — `iris.properties`, `sodium-options.json`, `MakeUp-UltraFast-9.6c.zip.txt`, `options.txt`.
+- `configs/` — `iris.properties`, `sodium-options.json`, `MakeUp-UltraFast-9.6c.zip.txt`, `options.txt`, `resolutionscaler.json`.
 - `changes.json` — полный список установленных `.jar` модов, шейдеров и изменений.
 - `modlist.json` — манифест базовых модов со ссылками и SHA-1.
 

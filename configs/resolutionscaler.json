@@ -1,0 +1,15 @@
+{
+  "upscalingEnabled": true,
+  "upscaleMode": "TEMPORAL",
+  "preset": "BALANCED",
+  "sharpnessPercent": 65,
+  "frameGenMode": "X2",
+  "frameGenQuality": "SIMPLE",
+  "frameGenLowLatency": true,
+  "frameGenFastPath": true,
+  "frameGenLockToRefresh": true,
+  "frameGenPresentVsync": false,
+  "frameGenHudEnabled": true,
+  "performanceOverlayEnabled": true,
+  "frameGenAutoDisable": false
+}

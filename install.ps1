@@ -5,7 +5,7 @@
 $ErrorActionPreference = "Stop"
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
-Write-Host "=== Fantasy++ 1.4.1 Custom (154 mods, Fabric 1.20.1) + 100+ FPS Shaders ===" -ForegroundColor Cyan
+Write-Host "=== Fantasy++ 1.4.1 Custom (155 mods, Fabric 1.20.1) + 100+ FPS Shaders ===" -ForegroundColor Cyan
 
 if (-not $GameDir) {
     if (Test-Path "D:\Minecraft\game") {
@@ -105,7 +105,8 @@ $extraSlugs = @(
     "enderman-overhaul",
     "mutant-monsters",
     "default-skill-trees",
-    "attributes"
+    "attributes",
+    "ggtu"
 )
 foreach ($slug in $extraSlugs) {
     try {
