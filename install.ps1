@@ -57,7 +57,7 @@ foreach ($entry in $zip.Entries) {
 $zip.Dispose()
 
 # Download base mods (skipping removed ones)
-$skipNames = @("firstperson-fabric-2.5.0-mc1.20.1.jar", "XaerosWorldMap_1.39.9_Fabric_1.20.jar")
+$skipNames = @("firstperson-fabric-2.5.0-mc1.20.1.jar", "XaerosWorldMap_1.39.9_Fabric_1.20.jar", "common-networking-fabric-1.0.5-1.20.1.jar")
 $total = $idx.files.Count; $i = 0; $ok = 0; $skip = 0; $fail = 0
 foreach ($f in $idx.files) {
     $i++
@@ -96,6 +96,7 @@ foreach ($rem in $skipNames) {
 # Install extra mods (JourneyMap, optimization, mobs, skill trees)
 $extraSlugs = @(
     "journeymap",
+    "common-network",
     "modernfix",
     "moreculling",
     "badoptimizations",
