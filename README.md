@@ -1,36 +1,27 @@
-# Minecraft Fantasy++ 1.4.1 Custom (168 модов, Fabric 1.20.1) + 100+ FPS Shaders
+﻿# Minecraft Fantasy++ Custom v2.0 (168 модов + GGTU + Шейдеры, Fabric 1.20.1)
 
-Кастомная сборка на базе **Fantasy++ 1.4.1** с прокачкой, кучей мобов/боссов, **JourneyMap** и максимальной оптимизацией под **Ryzen 5 2600X + RX 580 8 ГБ + 16 ГБ ОЗУ**.
+Точная копия актуальной сборки: **168 модов + 3 шейдера + 5 ресурспаков + все настроенные конфиги** (`176 / 176` файлов подтверждены по SHA-1 и SHA-512 через Modrinth API).
 
-> Сами `.jar` модов и `.zip` шейдеров не заливаются в git — `install.bat` скачивает все файлы напрямую с официального **Modrinth API** с проверкой **SHA-1**.
+## Установка в 1 клик
 
-## Что в сборке
-- **База (руды, броня, мечи, данжи, боссы):** `Mythic Metals`, `Alloy Forgery`, `Immersive Armors`, `Simply Swords`, `Marium's Soulslike Weaponry`, `Better Combat`, `Spell Engine` (`Paladins`, `Wizards`, `Archers`), `Bosses of Mass Destruction`, `Aquamirae`, `BetterNether`, `Dungeons and Taverns`, `Terralith`, `CTOV`, полный набор `YUNG's Better`.
-- **Добавлены мобы и мутанты:** `Mutant Monsters`, `Creeper Overhaul`, `Enderman Overhaul` *(+ базовые `Friends&Foes`, `Mobs of Mythology`, `More Mob Variants`, `Naturalist`)*.
-- **Добавлена прокачка персонажа:** `Pufferfish's Skills` + `Pufferfish's Attributes` + `Default Skill Trees`.
-- **Добавлена карта:** `JourneyMap` (`J` — карта, миникарта, точки смерти).
-- **Удалены:** `First-person Model` (тело от первого лица) и `Xaero's World Map` (заменён на `JourneyMap`).
-- **Оптимизация (100+ FPS):** `Sodium`, `Lithium`, `Starlight`, `FerriteCore`, `EntityCulling`, `ImmediatelyFast`, `MemoryLeakFix`, `Indium`, `Iris`, **`ModernFix`**, **`MoreCulling`**, **`BadOptimizations`**, **`Krypton`**, **`Noisium`**.
-- **Полоски ХП и HUD:** `Neat`, `Jade`.
-- **Доп. биомы, данжи и деревни:** `Regions Unexplored`, `When Dungeons Arise`, `Towns and Towers`, `Structory`.
-- **Уникальные статы оружия и брони:** `Tierify` *(редкость, перековка, разные характеристики на каждом мече и броне)*.
-- **Новые зачарования и описания:** `Majrusz's Enchantments`, `Extra Enchantments and Curses`, `Enchantment Descriptions`.
-- **Апскейлинг и генерация кадров:** `GGTU 5.2.7` (включены `TEMPORAL BALANCED` + `Frame Gen X2`, оверлей и низкая задержка).
-- **Шейдеры:** `MakeUp - Ultra Fast` (настроен без тяжёлых теней для 100+ FPS), `Complementary Reimagined` и `BSL`.
-
-## Установка в 1 клик (Legacy Launcher / `.minecraft`)
-1. Скачайте архив репозитория (**Code → Download ZIP**) и распакуйте.
+### Способ 1 — Legacy Launcher / обычный `.minecraft`
+1. Скачайте архив репозитория: **Code → Download ZIP** (или [main.zip](https://github.com/softyoga/minecraft-fantasy-plus-plus/archive/refs/heads/main.zip)) и распакуйте.
 2. Запустите **`install.bat`**.
-3. В лаунчере выберите **`fabric-loader-0.16.14-1.20.1`**, выделите **`6144 МБ` (6 ГБ) ОЗУ** и запускайте.
+3. Выберите папку игры (по умолчанию `D:\Minecraft\game` или `%APPDATA%\.minecraft`).
+4. В лаунчере выберите **`fabric-loader-0.16.14-1.20.1`**, выделите **`6144 МБ` (6 ГБ) ОЗУ** и запускайте.
 
-## Файлы репозитория
-- `install.bat` / `install.ps1` — автоматический установщик.
-- `Fantasy++-1.4.1.mrpack` — базовый манифест сборки (`9,5 МБ`).
-- `configs/` — `iris.properties`, `sodium-options.json`, `MakeUp-UltraFast-9.6c.zip.txt`, `options.txt`, `resolutionscaler.json`.
-- `changes.json` — полный список установленных `.jar` модов, шейдеров и изменений.
-- `modlist.json` — манифест базовых модов со ссылками и SHA-1.
+### Способ 2 — Modrinth App / Prism Launcher
+1. Скачайте **`Fantasy++-Custom-168-mods.mrpack`** из вкладки **Releases** (или из корня репозитория).
+2. Импортируйте `.mrpack` — внутри уже **все 168 модов, шейдеры, ресурспаки и все конфиги**!
 
-## Горячие клавиши
-- **`J`** — карта JourneyMap.
-- **`K`** — прокачка навыков / выключение шейдеров *(если совпадут, переназначьте в Настройки → Управление)*.
-- **`O`** — выбор шейдера.
+## Что внутри (v2.0 Custom)
+- **Руды, броня и мечи:** `Mythic Metals`, `Alloy Forgery`, `Immersive Armors`, `Simply Swords`, `Marium's Soulslike Weaponry`, `Better Combat`, `Spell Engine` (`Paladins`, `Wizards`, `Archers`), `Trinkets`.
+- **Уникальные статы на оружии и броне:** `Tierify` + `Necronomicon` *(редкость, перековка, разный урон/крит/скорость на каждом мече)*.
+- **Зачарования и описания:** `Majrusz's Enchantments`, `Extra Enchantments and Curses`, `Enchantment Descriptions`.
+- **Боссы, мобы и мутанты:** `Bosses of Mass Destruction`, `Aquamirae`, `Soulslike Weaponry`, `Mutant Monsters`, `Creeper Overhaul`, `Enderman Overhaul`, `Friends&Foes`, `Mobs of Mythology`, `More Mob Variants`, `Naturalist`.
+- **Биомы, данжи и деревни:** `Regions Unexplored` (70+ биомов), `Terralith`, `Tectonic`, `Incendium`, `BetterNether`, `BetterEnd`, `When Dungeons Arise`, `Dungeons and Taverns`, `Towns and Towers`, `Structory`, `CTOV`, весь набор `YUNG's Better`.
+- **Прокачка персонажа:** `Pufferfish's Skills` + `Pufferfish's Attributes` + `Default Skill Trees`.
+- **Карта и ХП:** `JourneyMap` (`J`, уже с фиксом `common-networking 1.0.6` — без вылетов!), `Neat`, `Jade`.
+- **Удалены:** `First-person Model`, `Xaero's World Map`, старый `common-networking 1.0.5`.
+- **FPS, апскейлинг и генерация кадров:** `Sodium`, `Lithium`, `Starlight`, `FerriteCore`, `EntityCulling`, `ImmediatelyFast`, `MemoryLeakFix`, `Indium`, `Iris`, `ModernFix`, `MoreCulling`, `BadOptimizations`, `Krypton`, `Noisium`, **`GGTU 5.2.7`** (`TEMPORAL BALANCED` + **`Frame Gen X2`**).
+- **Шейдеры:** `MakeUp - Ultra Fast 9.6c` *(активен по умолчанию без тяжёлых теней)*, `Complementary Reimagined r5.10.1`, `BSL v10.0`.
