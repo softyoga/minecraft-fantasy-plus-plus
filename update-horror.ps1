@@ -30,4 +30,4 @@ foreach ($m in $manifest) {
     Write-Host "[$i/$($manifest.Count)] Downloading $($m.file)..." -ForegroundColor Cyan
     Invoke-WebRequest -Uri $m.url -OutFile $dest -Headers $headers -UseBasicParsing -TimeoutSec 120
 }
-Write-Host "`nGOTOVO! Vse 17 novyh modov ustanovleny, staryi ForgeConfigAPIPort 8.0.2 udalen!" -ForegroundColor Green
+Write-Host "`nGOTOVO! Vse 20 novyh modov ustanovleny, staryi ForgeConfigAPIPort 8.0.2 udalen!" -ForegroundColor Green

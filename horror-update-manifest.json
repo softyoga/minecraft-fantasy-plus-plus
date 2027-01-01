@@ -84,10 +84,22 @@
     "url": "https://cdn.modrinth.com/data/FZmGDE43/versions/S2yuB3CX/mcdw-9.0.4.jar"
   },
   {
+    "file": "servercore-fabric-1.5.2+1.20.1.jar",
+    "sha1": "681757921997f3ab8455a968bf77ee4f305b82ed",
+    "size": 815594,
+    "url": "https://cdn.modrinth.com/data/4WWQxlQP/versions/m978FuzE/servercore-fabric-1.5.2%2B1.20.1.jar"
+  },
+  {
     "file": "simplymore-fabric-1.1.5+1.20.1.jar",
     "sha1": "93292d71b102ad203e8142469e3111025871001c",
     "size": 1546144,
     "url": "https://cdn.modrinth.com/data/zhpyD8Y0/versions/6xzex4RD/simplymore-fabric-1.1.5%2B1.20.1.jar"
+  },
+  {
+    "file": "structure_layout_optimizer-fabric-1.0.12.jar",
+    "sha1": "dfea8dc548316a9cf61bbf87401c8ff01e1d629a",
+    "size": 94933,
+    "url": "https://cdn.modrinth.com/data/ayPU0OHc/versions/HFbfsv2C/structure_layout_optimizer-fabric-1.0.12.jar"
   },
   {
     "file": "tenseambience-1.18.2-1.21.8-FABRIC-2.0.0.jar",
@@ -100,5 +112,11 @@
     "sha1": "be8ea3a17f67d502fb341f5962e3c6bc43fb4071",
     "size": 5866524,
     "url": "https://cdn.modrinth.com/data/e2UrUTKG/versions/ANT4Bkmv/the_obsessed-2.0.1b-fabric-1.20.1.jar"
+  },
+  {
+    "file": "vmp-fabric-mc1.20.1-0.2.0+beta.7.102-all.jar",
+    "sha1": "46e896cabf7813275413c97e6dd2f48ef534057d",
+    "size": 487043,
+    "url": "https://cdn.modrinth.com/data/wnEe9KBa/versions/sV8lIBhJ/vmp-fabric-mc1.20.1-0.2.0%2Bbeta.7.102-all.jar"
   }
 ]
