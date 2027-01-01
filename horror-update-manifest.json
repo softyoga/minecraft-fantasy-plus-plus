@@ -1,0 +1,104 @@
+[
+  {
+    "file": "ArPhEx-6.0.5e-fabric-1.20.1.jar",
+    "sha1": "65fb5c081b499ca3c98033e8708533e4419b8856",
+    "size": 19034132,
+    "url": "https://cdn.modrinth.com/data/k0RPP4IO/versions/SP1gBgqe/ArPhEx-6.0.5e-fabric-1.20.1.jar"
+  },
+  {
+    "file": "Better Cave Dweller-1.20.1-fabric.jar",
+    "sha1": "eadbe66defe9f35a21aa0ebacdd3837e42525833",
+    "size": 1898270,
+    "url": "https://cdn.modrinth.com/data/L5PDxO3G/versions/U9hSycXp/Better%20Cave%20Dweller-1.20.1-fabric.jar"
+  },
+  {
+    "file": "ForgeConfigAPIPort-v8.0.3-1.20.1-Fabric.jar",
+    "sha1": "41f146d16a37f62e84e60cab226058d1a87f9cec",
+    "size": 396628,
+    "url": "https://cdn.modrinth.com/data/ohNO6lps/versions/HvR3IdRE/ForgeConfigAPIPort-v8.0.3-1.20.1-Fabric.jar"
+  },
+  {
+    "file": "From-The-Fog-1.20-v1.9.2-Forge-Fabric.jar",
+    "sha1": "8508868b645b4c8bcdfef1437f0278173eaadbbb",
+    "size": 4749752,
+    "url": "https://cdn.modrinth.com/data/p1WH6sHr/versions/JTd3TFcc/From-The-Fog-1.20-v1.9.2-Forge-Fabric.jar"
+  },
+  {
+    "file": "TheManFromTheFog-1.1.1+fabric.mc.1.20.1.jar",
+    "sha1": "06669c0c42fab17aecee517082adbcde899a099e",
+    "size": 11761006,
+    "url": "https://cdn.modrinth.com/data/118OmVLd/versions/8hRVUj9Y/TheManFromTheFog-1.1.1%2Bfabric.mc.1.20.1.jar"
+  },
+  {
+    "file": "advancednetherite-fabric-2.1.3-1.20.1.jar",
+    "sha1": "f5a8f912232ccaeac0e2167f2e9347b5da1bb26e",
+    "size": 502658,
+    "url": "https://cdn.modrinth.com/data/CFX9ftUJ/versions/KLFf6PpA/advancednetherite-fabric-2.1.3-1.20.1.jar"
+  },
+  {
+    "file": "artifacts-fabric-9.5.17.jar",
+    "sha1": "c851630a411fa287ac64214ba73d1c978d805048",
+    "size": 960096,
+    "url": "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/txBP6ArM/artifacts-fabric-9.5.17.jar"
+  },
+  {
+    "file": "death_knights-fabric-1.0.0-1.20.1.jar",
+    "sha1": "61511112de79a2e712b9a7520e9b7807ad19c190",
+    "size": 377252,
+    "url": "https://cdn.modrinth.com/data/2EQER1gD/versions/3uS9blRi/death_knights-fabric-1.0.0-1.20.1.jar"
+  },
+  {
+    "file": "eternal_attributes-fabric-1.0.0-1.20.1.jar",
+    "sha1": "b256a1e8c45eba5e576b0b8165b0e9cf90024f0f",
+    "size": 12161,
+    "url": "https://cdn.modrinth.com/data/gRpWzx1s/versions/AIfteXrs/eternal_attributes-fabric-1.0.0-1.20.1.jar"
+  },
+  {
+    "file": "fabricnocturnaldweller1.0.0-1.20.1.jar",
+    "sha1": "be980e995c9b85248e3972c9413e8e7f13034ea2",
+    "size": 375634,
+    "url": "https://cdn.modrinth.com/data/ohBLEEj5/versions/kciH4FPJ/fabricnocturnaldweller1.0.0-1.20.1.jar"
+  },
+  {
+    "file": "fake_join_leave-fabric-1.20.1-1.0.0.jar",
+    "sha1": "bc68e0db095608165682f9960925d786ca6a7b0a",
+    "size": 14580,
+    "url": "https://cdn.modrinth.com/data/6OgYdPlK/versions/Ul3awQd3/fake_join_leave-fabric-1.20.1-1.0.0.jar"
+  },
+  {
+    "file": "horrormessages-1.0.1-fabric-1.20.1.jar",
+    "sha1": "31fbf44251803cf23588351d635b56afaaea0918",
+    "size": 18377,
+    "url": "https://cdn.modrinth.com/data/dxrOAhj5/versions/19hbrXn8/horrormessages-1.0.1-fabric-1.20.1.jar"
+  },
+  {
+    "file": "mcda-5.0.2.jar",
+    "sha1": "b65ccedcc1323b02eb66433e0c8c99c7ddcfe7b9",
+    "size": 1101138,
+    "url": "https://cdn.modrinth.com/data/oMitr7dU/versions/kOZVEfRn/mcda-5.0.2.jar"
+  },
+  {
+    "file": "mcdw-9.0.4.jar",
+    "sha1": "3412ce494badd3b583d2f7c9a3460511db38d11b",
+    "size": 1494390,
+    "url": "https://cdn.modrinth.com/data/FZmGDE43/versions/S2yuB3CX/mcdw-9.0.4.jar"
+  },
+  {
+    "file": "simplymore-fabric-1.1.5+1.20.1.jar",
+    "sha1": "93292d71b102ad203e8142469e3111025871001c",
+    "size": 1546144,
+    "url": "https://cdn.modrinth.com/data/zhpyD8Y0/versions/6xzex4RD/simplymore-fabric-1.1.5%2B1.20.1.jar"
+  },
+  {
+    "file": "tenseambience-1.18.2-1.21.8-FABRIC-2.0.0.jar",
+    "sha1": "87784235a27967208be982886359570b6ceabdc2",
+    "size": 88166183,
+    "url": "https://cdn.modrinth.com/data/9qIVVBj8/versions/ScuqVfg0/tenseambience-1.18.2-1.21.8-FABRIC-2.0.0.jar"
+  },
+  {
+    "file": "the_obsessed-2.0.1b-fabric-1.20.1.jar",
+    "sha1": "be8ea3a17f67d502fb341f5962e3c6bc43fb4071",
+    "size": 5866524,
+    "url": "https://cdn.modrinth.com/data/e2UrUTKG/versions/ANT4Bkmv/the_obsessed-2.0.1b-fabric-1.20.1.jar"
+  }
+]
