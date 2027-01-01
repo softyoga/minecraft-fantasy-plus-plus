@@ -25,3 +25,10 @@
 - **Удалены:** `First-person Model`, `Xaero's World Map`, старый `common-networking 1.0.5`.
 - **FPS, апскейлинг и генерация кадров:** `Sodium`, `Lithium`, `Starlight`, `FerriteCore`, `EntityCulling`, `ImmediatelyFast`, `MemoryLeakFix`, `Indium`, `Iris`, `ModernFix`, `MoreCulling`, `BadOptimizations`, `Krypton`, `Noisium`, **`GGTU 5.2.7`** (`TEMPORAL BALANCED` + **`Frame Gen X2`**).
 - **Шейдеры:** `MakeUp - Ultra Fast 9.6c` *(активен по умолчанию без тяжёлых теней)*, `Complementary Reimagined r5.10.1`, `BSL v10.0`.
+## Обновление v3.0.0-horror (ТОЛЬКО новые моды — копируй и вставь)
+Скачай **`horror-balance-update.zip`** из релиза **[v3.0.0-horror](https://github.com/softyoga/minecraft-fantasy-plus-plus/releases/tag/v3.0.0-horror)** (`~140 МБ`):
+1. Закрой Minecraft.
+2. **УДАЛИ** из папки `mods` старый файл: **`ForgeConfigAPIPort-v8.0.2-1.20.1-Fabric.jar`**
+3. **Скопируй** все 17 `.jar` из `horror-balance-update\mods\` → в свою папку `mods\`.
+4. *(По желанию)* скопируй 2 ресурспака из `horror-balance-update\resourcepacks\` → в `resourcepacks\`.
+5. Запускай игру (в `mods` станет `184` файла).

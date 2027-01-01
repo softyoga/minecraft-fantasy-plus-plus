@@ -1,3 +1,6 @@
 ﻿*.log
 *.tmp
+*.zip
+horror-balance-update/mods/
+horror-balance-update/resourcepacks/
 
